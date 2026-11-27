@@ -1,7 +1,6 @@
 // import React from 'react'
 
 import Hero from "./Hero";
-import Card from "./Card";
 import ImpactSection from "./ImpactSection";
 import Join from "./Join";
 import Motto from "./Motto";
@@ -16,11 +15,11 @@ const HomeComp = () => {
       <Motto />
       <About/>
       <ImpactSection />
-      {/* <Card /> */}
+
       <Join />
       <Jion1/>
       <Programmes/>
-      {/* <MembershipForm/> */}
+
     </div>
   );
 };

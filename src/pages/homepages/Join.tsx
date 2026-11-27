@@ -5,7 +5,7 @@ import {
   Users,
   HandHeart,
   HeartHandshake,
-  UsersRound,
+
   UserRound,
 } from "lucide-react";
 const joinOptions = [

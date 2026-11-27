@@ -125,7 +125,7 @@ export default function ImpactSection() {
 
           {/* Programme cards */}
           <div className="grid gap-5 sm:grid-cols-2">
-            {programmes.map((item, index) => {
+            {programmes.map((item) => {
               const Icon = item.icon;
 
               return (
