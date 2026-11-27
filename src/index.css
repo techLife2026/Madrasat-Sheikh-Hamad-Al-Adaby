@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.form-input {
+  @apply mt-2 w-full rounded-lg border border-[#24532F] bg-[white] px-4 py-3 text-sm outline-none transition focus:border-[#07532F] focus:ring-2 focus:ring-[#07532F]/10;
+}
+
+label {
+  @apply text-sm font-medium text-gray-700;
+}
