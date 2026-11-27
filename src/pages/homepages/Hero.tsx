@@ -60,7 +60,8 @@ const Hero = () => {
           <img
             src={girl}
             alt="Student of Madrasat Sheikh Hamad Al-Adaby"
-            className="relative z-10 w-full max-w-[470px] h-[400px] sm:h-[500px] object-cover object-top rounded-t-full rounded-b-2xl shadow-xl"
+            className="relative z-10 w-full max-w-117.5 h-100 sm:h-[500
+            px] object-cover object-top rounded-t-full rounded-b-2xl shadow-xl"
           />
 
         </div>
