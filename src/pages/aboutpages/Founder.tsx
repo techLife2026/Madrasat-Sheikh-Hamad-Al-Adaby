@@ -1,4 +1,5 @@
 
+import ustaz from "../../assets/ustaz.png"
 const Founder = () => {
   return (
     <section className="bg-white px-5 py-20 md:px-10 lg:px-20">
@@ -7,7 +8,7 @@ const Founder = () => {
 
           <div className="overflow-hidden rounded-2xl bg-[#E8E2D8]">
             <img
-              src="/images/founder.jpg"
+              src={ustaz}
               alt="Faḍīlat Sheikh Daud Saheed Olarewaju Al-Adaby"
               className="h-100 w-full object-cover md:h-120"
             />
