@@ -101,7 +101,7 @@ const CoreValues = () => {
           </h2>
 
           <p
-            className="mt-3 text-xl text-[#94785D]"
+            className="mt-3 text-xl text-[#D6A928]"
             dir="rtl"
           >
             قيمنا ومبادئنا
@@ -148,7 +148,7 @@ const CoreValues = () => {
                   {value.title}
                 </h4>
 
-                <p className="mt-1 text-sm font-medium text-[#94785D]">
+                <p className="mt-1 text-sm font-medium text-[#D6A928]">
                   {value.subtitle}
                 </p>
 

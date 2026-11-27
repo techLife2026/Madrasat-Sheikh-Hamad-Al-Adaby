@@ -10,7 +10,7 @@ const AboutMadrasat = () => {
             About the Madrasat
           </h2>
 
-          <p className="mt-3 text-xl text-[#94785D]" dir="rtl">
+          <p className="mt-3 text-xl text-[#D6A928]" dir="rtl">
             نبذة عن المدرسة
           </p>
         </div>
@@ -52,7 +52,7 @@ const AboutMadrasat = () => {
             <p className="text-2xl font-bold text-[#1B411F]" dir="rtl">
               الأدب فوق العلم
             </p>
-            <p className="mt-3 font-semibold text-[#94785D]">
+            <p className="mt-3 font-semibold text-[#D6A928]">
               Good Manners Before Knowledge.
             </p>
           </div>

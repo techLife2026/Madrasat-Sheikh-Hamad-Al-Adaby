@@ -14,14 +14,14 @@ const Vision = () => {
 
         <div>
           <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#94785D]">
-            Our Aspiration
+
           </span>
 
           <h2 className="mt-4 text-3xl font-bold text-[#1B411F] md:text-4xl">
             Our Vision
           </h2>
 
-          <p className="mt-3 text-xl text-[#94785D]" dir="rtl">
+          <p className="mt-3 text-xl text-[#D6A928]" dir="rtl">
             رؤيتنا
           </p>
 

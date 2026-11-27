@@ -6,14 +6,14 @@ const Mission = () => {
 
         <div className="order-2 md:order-1">
           <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#94785D]">
-            Our Commitment
+     
           </span>
 
           <h2 className="mt-4 text-3xl font-bold text-[#1B411F] md:text-4xl">
             Our Mission
           </h2>
 
-          <p className="mt-3 text-xl text-[#94785D]" dir="rtl">
+          <p className="mt-3 text-xl text-[#D6A928]" dir="rtl">
             رسالتنا
           </p>
 

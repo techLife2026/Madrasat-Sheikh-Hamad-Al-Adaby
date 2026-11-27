@@ -142,7 +142,7 @@ const Programmes = () => {
           {/* Heading */}
           <div className="mx-auto mb-14 max-w-3xl text-center">
             <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#94785D]">
-              What We Teach
+     
             </span>
 
             <h2 className="mt-4 text-3xl font-bold text-[#1B411F] md:text-5xl">
@@ -150,7 +150,7 @@ const Programmes = () => {
             </h2>
 
             <p
-              className="mt-3 text-xl text-[#94785D]"
+              className="mt-3 text-xl text-[#D6A928]"
               dir="rtl"
             >
               برامجنا التعليمية
@@ -184,7 +184,7 @@ const Programmes = () => {
                   </h3>
 
                   <p
-                    className="mt-2 text-lg text-[#94785D]"
+                    className="mt-2 text-lg text-[#D6A928]"
                     dir="rtl"
                   >
                     {item.arabic}
@@ -206,7 +206,7 @@ const Programmes = () => {
                             key={topic}
                             className="flex items-start gap-3 text-sm leading-7 text-gray-600"
                           >
-                            <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#94785D]" />
+                            <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#D6A928]" />
                             <span>{topic}</span>
                           </li>
                         ))}
@@ -233,7 +233,7 @@ const Programmes = () => {
           {/* Heading */}
           <div className="mx-auto mb-14 max-w-3xl text-center">
             <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D8C6AD]">
-              Beyond The Classroom
+       
             </span>
 
             <h2 className="mt-4 text-3xl font-bold md:text-5xl">
@@ -241,7 +241,7 @@ const Programmes = () => {
             </h2>
 
             <p
-              className="mt-3 text-xl text-[#D8C6AD]"
+              className="mt-3 text-xl text-[#D6A928]"
               dir="rtl"
             >
               أنشطتنا وبرامجنا
@@ -271,7 +271,7 @@ const Programmes = () => {
                             </h3>
 
                             <p
-                                className="mt-2 text-lg text-[#D8C6AD]"
+                                className="mt-2 text-lg text-[#D6A928]"
                                 dir="rtl"
                             >
                                 {item.arabic}
