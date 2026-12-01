@@ -1,9 +1,67 @@
 
+import { useState } from "react";
+import type { FormEvent, ChangeEvent } from "react";
+import emailjs from "@emailjs/browser";
 import { MapPin, Phone, Mail, Send } from "lucide-react";
 
 const Contact = () => {
+  const [formData, setFormData] = useState({
+    from_name: "",
+    from_email: "",
+    subject: "",
+    message: "",
+  });
+
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [status, setStatus] = useState("");
+  const [isSuccess, setIsSuccess] = useState(false);
+
+  const handleChange = (
+    e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  ) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value,
+    });
+  };
+
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+
+    setIsSubmitting(true);
+    setStatus("");
+
+    try {
+      await emailjs.send(
+        "service_toytqap",
+        "template_um1yb4i",
+        {
+          ...formData,
+          to_email: "olarewajudaud24@gmail.com",
+        },
+        "idIM9_Nkpf7SoC93v"
+      );
+
+      setIsSuccess(true);
+      setStatus("Your message has been sent successfully. Thank you for contacting us!");
+
+      setFormData({
+        from_name: "",
+        from_email: "",
+        subject: "",
+        message: "",
+      });
+    } catch (error) {
+      console.error("EmailJS Error:", error);
+      setIsSuccess(false);
+      setStatus("Failed to send your message. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   return (
-    <section className="w-full bg-[white] px-5 py-16">
+    <section className="w-full bg-white px-5 py-16">
       <div className="mx-auto max-w-7xl">
 
         {/* Heading */}
@@ -71,10 +129,14 @@ const Contact = () => {
           </div>
 
           {/* Contact Form */}
-          <form className="rounded-2xl border border-[#E6D7B5] bg-white p-8 shadow-sm">
+          <form
+            onSubmit={handleSubmit}
+            className="rounded-2xl border border-[#E6D7B5] bg-white p-8 shadow-sm"
+          >
             <h3 className="mb-2 text-2xl font-bold text-[#07532F]">
               Send Us a Message
             </h3>
+
             <p className="mb-7 text-sm text-gray-500">
               Fill in the form below to get in touch with us.
             </p>
@@ -84,6 +146,10 @@ const Contact = () => {
                 Full Name
               </label>
               <input
+                required
+                name="from_name"
+                value={formData.from_name}
+                onChange={handleChange}
                 type="text"
                 placeholder="Enter your name"
                 className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#07532F]"
@@ -95,6 +161,10 @@ const Contact = () => {
                 Email Address
               </label>
               <input
+                required
+                name="from_email"
+                value={formData.from_email}
+                onChange={handleChange}
                 type="email"
                 placeholder="Enter your email"
                 className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#07532F]"
@@ -106,6 +176,10 @@ const Contact = () => {
                 Subject
               </label>
               <input
+                required
+                name="subject"
+                value={formData.subject}
+                onChange={handleChange}
                 type="text"
                 placeholder="Message subject"
                 className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#07532F]"
@@ -117,17 +191,35 @@ const Contact = () => {
                 Message
               </label>
               <textarea
+                required
+                name="message"
+                value={formData.message}
+                onChange={handleChange}
                 rows={5}
                 placeholder="Write your message..."
                 className="w-full resize-none rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-[#07532F]"
               />
             </div>
 
+            {status && (
+              <div
+                className={`mb-5 rounded-lg p-4 text-sm ${
+                  isSuccess
+                    ? "bg-green-50 text-green-700"
+                    : "bg-red-50 text-red-700"
+                }`}
+              >
+                {status}
+              </div>
+            )}
+
             <button
-              
-              className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#07532F] px-6 py-3 font-semibold text-white transition hover:bg-[#064225]"
+              type="submit"
+              disabled={isSubmitting}
+              className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#07532F] px-6 py-3 font-semibold text-white transition hover:bg-[#064225] disabled:cursor-not-allowed disabled:opacity-60"
             >
-              Send Message <Send size={18} />
+              {isSubmitting ? "Sending..." : "Send Message"}
+              {!isSubmitting && <Send size={18} />}
             </button>
           </form>
         </div>
