@@ -157,7 +157,9 @@ const CoreValues = () => {
                   {value.description}
                 </p>
 
-                <div className="mt-6 h-1 w-12 rounded-full bg-[#D6A928] transition-all group-hover:w-20" />
+                <div className="group">
+  <div className="mt-6 h-1 w-12 rounded-full bg-[#D6A928] transition-all duration-500 ease-in-out group-hover:w-20" />
+</div>
               </article>
             );
           })}
