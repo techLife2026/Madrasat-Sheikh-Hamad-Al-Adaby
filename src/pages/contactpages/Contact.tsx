@@ -33,7 +33,7 @@ const Contact = () => {
 
     try {
       await emailjs.send(
-        "service_toytqap",
+        "service_ph6z9zs",
         "template_um1yb4i",
         {
           ...formData,
