@@ -1,4 +1,4 @@
-
+import logo from "../../assets/logo.png"
 
 const Footer = () => {
   return (
@@ -8,7 +8,7 @@ const Footer = () => {
         {/* Logo and Description */}
         <div className="flex-1">
           <img
-            src="/logo.png"
+            src={logo}
             alt="Madrasat Logo"
             className="mb-4 h-16 w-16 object-contain"
           />
