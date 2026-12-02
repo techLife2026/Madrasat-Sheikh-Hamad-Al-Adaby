@@ -1,9 +1,15 @@
+import { BiSolidHandRight } from "react-icons/bi";
+import quran from "../../assets/Quranic-Studies.png"
+import arabic from "../../assets/arabic language.png"
+import islamic from "../../assets/Islamic Studies.jpg"
+import clases from  "../../assets/classes.png"
+import learn from  "../../assets/learning.png"
 
 const educationalProgrammes = [
   {
     title: " Qur’anic Studies",
     arabic: "الدراسات القرآنية",
-    image: "/images/quran.jpg",
+    image: quran,
     description:
       "Our Qur’anic Studies programme is dedicated to teaching students the proper recitation, memorisation and understanding of the Holy Qur’an.",
     topics: [
@@ -15,7 +21,7 @@ const educationalProgrammes = [
   {
     title: " Arabic Language",
     arabic: "اللغة العربية",
-    image: "/images/arabic.jpg",
+    image: arabic,
     description:
       "Our Arabic Language programme aims to equip students with the necessary skills to read, write, speak and understand Arabic effectively.",
     topics: [
@@ -28,7 +34,7 @@ const educationalProgrammes = [
   {
     title: " Islamic Studies",
     arabic: "الدراسات الإسلامية",
-    image: "/images/islamic-studies.jpg",
+    image: islamic,
     description:
       "Our Islamic Studies programme provides students with essential and beneficial knowledge of Islam to strengthen their faith, worship, understanding and practical application of Islamic teachings.",
     topics: [
@@ -43,7 +49,7 @@ const educationalProgrammes = [
   {
     title: " Children and Teenagers' Classes",
     arabic: "دروس الأطفال والناشئة",
-    image: "/images/children.jpg",
+    image: clases,
     description:
       "We provide educational classes specifically designed for children and teenagers to nurture their Islamic knowledge, Qur’anic skills, Arabic language abilities, good manners and moral upbringing from an early age.",
     extra:
@@ -52,7 +58,7 @@ const educationalProgrammes = [
   {
     title: " Flexible Learning Options",
     arabic: "أنظمة الدراسة",
-    image: "/images/flexible-learning.jpg",
+    image: learn,
     description:
       "To accommodate learners with different schedules and needs, our programmes are available through the following learning arrangements:",
     topics: [
@@ -65,42 +71,42 @@ const educationalProgrammes = [
 
 const activities = [
   {
-    title: "A. Islamic Lectures",
+    title: " Islamic Lectures",
     arabic: "المحاضرات الإسلامية",
     image: "/images/lectures.jpg",
     description:
       "Organising Islamic lectures and enlightenment programmes to educate Muslims on essential aspects of Islam, worship, morality, family life and everyday religious responsibilities.",
   },
   {
-    title: "B. Islamic Seminars",
+    title: " Islamic Seminars",
     arabic: "الندوات الإسلامية",
     image: "/images/seminars.jpg",
     description:
       "Conducting seminars and educational gatherings aimed at promoting Islamic knowledge, spiritual development, community awareness and intellectual growth.",
   },
   {
-    title: "C. Qur’anic Recitation",
+    title: " Qur’anic Recitation",
     arabic: "تلاوة القرآن الكريم",
     image: "/images/recitation.jpg",
     description:
       "Encouraging proper Qur’anic recitation, learning, memorisation and adherence to the rules of Tajweed.",
   },
   {
-    title: "D. Qur’anic Recitation Competitions",
+    title: " Qur’anic Recitation Competitions",
     arabic: "مسابقات تلاوة القرآن الكريم",
     image: "/images/competitions.jpg",
     description:
       "Organising Qur’anic competitions to encourage participants to improve their recitation, memorisation, confidence and knowledge of the Holy Qur’an.",
   },
   {
-    title: "E. Ramadan Tafseer Programme",
+    title: " Ramadan Tafseer Programme",
     arabic: "برنامج التفسير الرمضاني",
     image: "/images/ramadan.jpg",
     description:
       "Organising special Ramadan Tafseer programmes to enlighten Muslims on the meanings, lessons, guidance and wisdom contained in the Holy Qur’an.",
   },
   {
-    title: "F. Other Islamic Events and Programmes",
+    title: " Other Islamic Events and Programmes",
     arabic: "الأنشطة والمناسبات الإسلامية الأخرى",
     image: "/images/islamic-events.jpg",
     description:
@@ -179,8 +185,8 @@ const Programmes = () => {
                 />
 
                 <div className="p-6 md:p-7">
-                  <h3 className="text-xl font-bold text-[#1B411F]">
-                    {item.title}
+                  <h3 className="text-xl font-bold text-[#1B411F] flex gap-1">
+                    <BiSolidHandRight className=" text-2xl lg:text-4xl text-orange-400" />{item.title}
                   </h3>
 
                   <p
@@ -191,7 +197,7 @@ const Programmes = () => {
                   </p>
 
                   <p className="mt-5 text-sm leading-7 text-gray-600">
-                   &#9758; {item.description}
+                   {item.description}
                   </p>
 
                   {item.topics && (
@@ -266,8 +272,8 @@ const Programmes = () => {
                             alt={item.title} />
 
                         <div className="p-6 md:p-7">
-                            <h3 className="text-xl font-bold text-white">
-                                {item.title}
+                            <h3 className="text-xl font-bold text-white flex gap-1">
+                                <BiSolidHandRight className=" text-2xl lg:text-4xl text-orange-400" />{item.title}
                             </h3>
 
                             <p
