@@ -4,6 +4,14 @@ import arabic from "../../assets/arabic language.png"
 import islamic from "../../assets/Islamic Studies.jpg"
 import clases from  "../../assets/classes.png"
 import learn from  "../../assets/learning.png"
+import lectures from  "../../assets/islamicletures.png"
+import senemar from  "../../assets/islamicsenemar.png"
+import reciting from  "../../assets/reciting.png"
+import competition from  "../../assets/compention.png"
+import other from  "../../assets/other.png"
+import program from  "../../assets/Programme.png"
+
+
 
 const educationalProgrammes = [
   {
@@ -73,42 +81,42 @@ const activities = [
   {
     title: " Islamic Lectures",
     arabic: "المحاضرات الإسلامية",
-    image: "/images/lectures.jpg",
+    image: lectures,
     description:
       "Organising Islamic lectures and enlightenment programmes to educate Muslims on essential aspects of Islam, worship, morality, family life and everyday religious responsibilities.",
   },
   {
     title: " Islamic Seminars",
     arabic: "الندوات الإسلامية",
-    image: "/images/seminars.jpg",
+    image: senemar,
     description:
       "Conducting seminars and educational gatherings aimed at promoting Islamic knowledge, spiritual development, community awareness and intellectual growth.",
   },
   {
     title: " Qur’anic Recitation",
     arabic: "تلاوة القرآن الكريم",
-    image: "/images/recitation.jpg",
+    image: reciting,
     description:
       "Encouraging proper Qur’anic recitation, learning, memorisation and adherence to the rules of Tajweed.",
   },
   {
     title: " Qur’anic Recitation Competitions",
     arabic: "مسابقات تلاوة القرآن الكريم",
-    image: "/images/competitions.jpg",
+    image: competition,
     description:
       "Organising Qur’anic competitions to encourage participants to improve their recitation, memorisation, confidence and knowledge of the Holy Qur’an.",
   },
   {
     title: " Ramadan Tafseer Programme",
     arabic: "برنامج التفسير الرمضاني",
-    image: "/images/ramadan.jpg",
+    image: program,
     description:
       "Organising special Ramadan Tafseer programmes to enlighten Muslims on the meanings, lessons, guidance and wisdom contained in the Holy Qur’an.",
   },
   {
     title: " Other Islamic Events and Programmes",
     arabic: "الأنشطة والمناسبات الإسلامية الأخرى",
-    image: "/images/islamic-events.jpg",
+    image: other,
     description:
       "Organising and participating in other important Islamic gatherings, educational programmes, religious events and community activities aimed at promoting Islam, unity, beneficial knowledge and good character.",
   },
