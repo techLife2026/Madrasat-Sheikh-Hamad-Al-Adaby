@@ -1,7 +1,7 @@
 
 const educationalProgrammes = [
   {
-    title: "A. Qur’anic Studies",
+    title: " Qur’anic Studies",
     arabic: "الدراسات القرآنية",
     image: "/images/quran.jpg",
     description:
@@ -13,7 +13,7 @@ const educationalProgrammes = [
     ],
   },
   {
-    title: "B. Arabic Language",
+    title: " Arabic Language",
     arabic: "اللغة العربية",
     image: "/images/arabic.jpg",
     description:
@@ -26,7 +26,7 @@ const educationalProgrammes = [
     ],
   },
   {
-    title: "C. Islamic Studies",
+    title: " Islamic Studies",
     arabic: "الدراسات الإسلامية",
     image: "/images/islamic-studies.jpg",
     description:
@@ -41,7 +41,7 @@ const educationalProgrammes = [
     ],
   },
   {
-    title: "D. Children and Teenagers' Classes",
+    title: " Children and Teenagers' Classes",
     arabic: "دروس الأطفال والناشئة",
     image: "/images/children.jpg",
     description:
@@ -50,7 +50,7 @@ const educationalProgrammes = [
       "Our aim is to raise a generation of knowledgeable, disciplined, God-conscious and morally upright Muslims.",
   },
   {
-    title: "E. Flexible Learning Options",
+    title: " Flexible Learning Options",
     arabic: "أنظمة الدراسة",
     image: "/images/flexible-learning.jpg",
     description:
@@ -191,7 +191,7 @@ const Programmes = () => {
                   </p>
 
                   <p className="mt-5 text-sm leading-7 text-gray-600">
-                    {item.description}
+                   &#9758; {item.description}
                   </p>
 
                   {item.topics && (

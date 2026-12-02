@@ -8,7 +8,6 @@ const NAV_LINKS = [
   { label: "About us", to: "/about" },
   { label: "Program", to: "/program" },
   { label: "Contact", to: "/contact" },
-  { label: "News", to: "/new" },
 ];
 
 export default function Header() {
