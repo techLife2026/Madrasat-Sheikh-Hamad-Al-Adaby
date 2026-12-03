@@ -1,3 +1,5 @@
+import vission from "../../assets/vission.png"
+
 
 const Vision = () => {
   return (
@@ -6,7 +8,7 @@ const Vision = () => {
 
         <div className="overflow-hidden rounded-2xl bg-[#E8E2D8]">
           <img
-            src="/images/vision.jpg"
+            src={vission}
             alt="Our Vision"
             className="h-87.5 w-full object-cover md:h-107.5"
           />

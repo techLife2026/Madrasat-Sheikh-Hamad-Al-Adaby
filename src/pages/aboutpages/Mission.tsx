@@ -1,3 +1,4 @@
+import mission from "../../assets/mission.png"
 
 const Mission = () => {
   return (
@@ -35,7 +36,7 @@ const Mission = () => {
 
         <div className="order-1 overflow-hidden rounded-2xl bg-[#E8E2D8] md:order-2">
           <img
-            src="/images/mission.jpg"
+            src={mission}
             alt="Our Mission"
             className="h-87.5 w-full object-cover md:h-107.5"
           />
