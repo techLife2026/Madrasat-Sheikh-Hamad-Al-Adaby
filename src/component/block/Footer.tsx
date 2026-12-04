@@ -1,10 +1,9 @@
-import logo from "../../assets/logo.png"
+import logo from "../../assets/logo.png";
 
 const Footer = () => {
   return (
     <footer className="bg-[#1B411F] px-8 py-12 text-white">
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-10 md:flex-row">
-
         {/* Logo and Description */}
         <div className="flex-1">
           <img
@@ -22,10 +21,18 @@ const Footer = () => {
         <div className="flex-1">
           <h3 className="mb-5 text-lg font-bold">Quick Links</h3>
           <ul className="space-y-3 text-sm text-gray-200">
-            <li><a href="/">Home</a></li>
-            <li><a href="/about">About Us</a></li>
-            <li><a href="/programmes">Programmes</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li>
+              <a href="/">Home</a>
+            </li>
+            <li>
+              <a href="/about">About Us</a>
+            </li>
+            <li>
+              <a href="/program">Programmes</a>
+            </li>
+            <li>
+              <a href="/contact">Contact</a>
+            </li>
           </ul>
         </div>
 
@@ -40,34 +47,32 @@ const Footer = () => {
           </ul>
         </div>
 
-  
-       {/* Contact */}
-<div className="flex-1">
-  <h3 className="mb-5 text-lg font-bold">Contact</h3>
+        {/* Contact */}
+        <div className="flex-1">
+          <h3 className="mb-5 text-lg font-bold">Contact</h3>
 
-  <ul className="space-y-4 text-sm text-gray-200">
-    <li>
-    
-      <a href="tel:09158801395" className="block hover:text-[#D6A928]">
-        09158801395
-      </a>
-      <a href="tel:08021163320" className="block hover:text-[#D6A928]">
-        08021163320
-      </a>
-    </li>
+          <ul className="space-y-4 text-sm text-gray-200">
+            <li>
+              <a href="tel:09158801395" className="block hover:text-[#D6A928]">
+                09158801395
+              </a>
+              <a href="tel:08021163320" className="block hover:text-[#D6A928]">
+                08021163320
+              </a>
+            </li>
 
-    <li>
-      <p className="mb-2 font-semibold text-white">EMAIL:</p>
-      <a
-        href="mailto:olarewajudaud24@gmail.com"
-        className="break-all hover:text-[#D6A928]"
-      >
-        olarewajudaud24@gmail.com
-      </a>
-    </li>
-  </ul>
-</div>
-</div>
+            <li>
+              <p className="mb-2 font-semibold text-white">EMAIL:</p>
+              <a
+                href="mailto:olarewajudaud24@gmail.com"
+                className="break-all hover:text-[#D6A928]"
+              >
+                olarewajudaud24@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
 
       <div className="mx-auto mt-10 max-w-7xl border-t border-white/20 pt-6">
         <p className="text-center text-xs text-gray-300">
