@@ -33,13 +33,14 @@ const Contact = () => {
 
     try {
       await emailjs.send(
-        "service_ph6z9zs",
-        "template_um1yb4i",
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         {
           ...formData,
           to_email: "olarewajudaud24@gmail.com",
+          form_type: "Contact Us",
         },
-        "idIM9_Nkpf7SoC93v"
+      import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
 
       setIsSuccess(true);
